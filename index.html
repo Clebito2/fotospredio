@@ -75,7 +75,10 @@
 
             // 5. Gera a galeria usando a nova ordem
             photoOrder.forEach(photoNumber => {
-                const photoSrc = `foto (${photoNumber}).jpg`;
+                // *** ALTERAÇÃO REALIZADA AQUI ***
+                // O caminho agora aponta diretamente para o repositório no GitHub.
+                // O espaço no nome do arquivo é substituído por %20 para funcionar na URL.
+                const photoSrc = `https://raw.githubusercontent.com/Clebito2/Apresenta-oPredio/main/foto%20(${photoNumber}).jpg`;
 
                 const galleryItem = `
                     <div class="gallery-card bg-white rounded-lg shadow-md overflow-hidden cursor-pointer group transform hover:-translate-y-1 transition-all duration-300 aspect-square">
